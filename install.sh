@@ -130,3 +130,5 @@ NODE
 fi
 
 echo "✔ Persona '$CHAR' terpasang. Sesi baru akan memakai persona ini."
+
+# pinned-ref friendly: works via curl | bash and local clone
