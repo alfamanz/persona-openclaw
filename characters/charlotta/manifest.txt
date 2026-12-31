@@ -1,0 +1,6 @@
+SOUL.md
+IDENTITY.md
+AGENTS.md
+USER.md
+CHARLOTTA.md
+identity.json

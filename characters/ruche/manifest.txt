@@ -1,0 +1,3 @@
+SOUL.md
+IDENTITY.md
+identity.json
