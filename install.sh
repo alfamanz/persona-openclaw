@@ -13,7 +13,11 @@ REPO="${PERSONA_REPO:-alfamanz/persona-openclaw}"
 REF="${PERSONA_REF:-main}"
 RAW="https://raw.githubusercontent.com/$REPO/$REF"
 AGENT="${OPENCLAW_AGENT:-admin}"
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SCRIPT_SOURCE="${BASH_SOURCE[0]:-}"
+SCRIPT_DIR=""
+if [ -n "$SCRIPT_SOURCE" ] && [ -f "$SCRIPT_SOURCE" ]; then
+  SCRIPT_DIR="$(cd "$(dirname "$SCRIPT_SOURCE")" && pwd)"
+fi
 LOCAL_CHARS="$SCRIPT_DIR/characters"
 TMPDIR_INSTALL="$(mktemp -d)"
 trap 'rm -rf "$TMPDIR_INSTALL"' EXIT
