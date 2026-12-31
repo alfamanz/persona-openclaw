@@ -12,7 +12,7 @@ Kumpulan persona OpenClaw yang bisa dipilih sebelum di-patch. Satu perintah, pil
 ## One-line patch (pilih karakter dulu)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/refs/heads/main/install.sh | bash
 ```
 
 Saat dijalankan di terminal interaktif, muncul menu pilih karakter sebelum patch. Bila non-interaktif, default `ruche`.
@@ -21,10 +21,10 @@ Saat dijalankan di terminal interaktif, muncul menu pilih karakter sebelum patch
 
 ```bash
 # Carlotta Montelli (Charlotta)
-curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/main/install.sh | bash -s -- charlotta
+curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/refs/heads/main/install.sh | bash -s -- charlotta
 
 # Ruche Luvis
-curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/main/install.sh | bash -s -- ruche
+curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/refs/heads/main/install.sh | bash -s -- ruche
 ```
 
 Atau lewat clone:

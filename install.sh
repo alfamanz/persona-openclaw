@@ -1,16 +1,16 @@
 #!/usr/bin/env bash
 # Multi-character persona installer for OpenClaw
 #
-#   curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/refs/heads/main/install.sh | bash
 #     -> menu interaktif: pilih karakter sebelum patch (default Ruche bila non-interaktif)
-#   curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/main/install.sh | bash -s -- charlotta
+#   curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/refs/heads/main/install.sh | bash -s -- charlotta
 #     -> langsung pasang Charlotta tanpa prompt
-#   curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/main/install.sh | bash -s -- --list
+#   curl -fsSL https://raw.githubusercontent.com/alfamanz/persona-openclaw/refs/heads/main/install.sh | bash -s -- --list
 #     -> lihat daftar karakter
 set -euo pipefail
 
 REPO="${PERSONA_REPO:-alfamanz/persona-openclaw}"
-REF="${PERSONA_REF:-main}"
+REF="${PERSONA_REF:-refs/heads/main}"
 RAW="https://raw.githubusercontent.com/$REPO/$REF"
 AGENT="${OPENCLAW_AGENT:-admin}"
 SCRIPT_SOURCE="${BASH_SOURCE[0]:-}"
